@@ -1,0 +1,2 @@
+jQuery(function($){if(!$('#et-info').length){$('#top-header .container').prepend('<div id="et-info"></div>');}
+$('#et-info').prepend('<span id="db-info-text" style="margin:0 10px">'+"Medical Massage in West Bend"+'</span>');});jQuery(function($){$('#footer-info').html("Massage Regeneration 1784 Barton Ave #20, West Bend, WI 53090");});
