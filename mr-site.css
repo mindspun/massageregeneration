@@ -23,3 +23,7 @@
   border-left: 1px solid rgba(255,255,255,.4);
 }
 #et-info-giftcard:hover { opacity: .8; }
+
+/* Mobile menu: make the hamburger tappable on iOS Safari */
+#et_mobile_nav_menu .mobile_nav,
+#et_mobile_nav_menu .mobile_menu_bar { cursor: pointer; -webkit-tap-highlight-color: transparent; }
