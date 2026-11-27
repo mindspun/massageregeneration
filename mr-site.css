@@ -1,0 +1,25 @@
+/* Site-wide overrides for the static Massage Regeneration site */
+
+/* "Book Now" as a button in the main menu (desktop) */
+#top-menu li.mr-book-btn { padding-right: 0; }
+#top-menu li.mr-book-btn > a {
+  display: inline-block;
+  background: #0c71c3;
+  color: #fff !important;
+  padding: 10px 20px !important;
+  margin-top: -10px;
+  border-radius: 6px;
+  transition: background .2s;
+}
+#top-menu li.mr-book-btn > a:hover,
+#top-menu li.mr-book-btn.current-menu-item > a { background: #1f4283; opacity: 1; }
+
+/* Gift Cards link in the blue top bar */
+#et-info-giftcard {
+  color: #fff;
+  font-weight: 600;
+  margin-left: 18px;
+  padding-left: 18px;
+  border-left: 1px solid rgba(255,255,255,.4);
+}
+#et-info-giftcard:hover { opacity: .8; }
